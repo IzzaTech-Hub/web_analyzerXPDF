@@ -1,2 +1,0 @@
-E:/ai_web_analyzer/android/app/.cxx/RelWithDebInfo/6lj115x4/x86_64/CMakeFiles/edit_cache.dir
-E:/ai_web_analyzer/android/app/.cxx/RelWithDebInfo/6lj115x4/x86_64/CMakeFiles/rebuild_cache.dir

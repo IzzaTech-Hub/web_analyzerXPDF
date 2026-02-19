@@ -1,6 +1,6 @@
 {
-    "name": "ai_web_analyzer",
-    "short_name": "ai_web_analyzer",
+    "name": "pdf",
+    "short_name": "pdf",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",
